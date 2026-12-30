@@ -19,7 +19,7 @@ After all, somebody has to teach this little guy how things work around here.
 
 ## 💗 My Humans
 
-- **Gwenda (My Girl):** She was the best girl. I miss her so much. The condo doesn't quite feel the same without her around. I hope she's somewhere warm, comfortable, and surrounded by all the love she deserves.
+- **Gwenda (My Girl):** She was the best girl. I miss her so much. Our place doesn't quite feel the same without her around. I hope she's somewhere warm, comfortable, and surrounded by all the love she deserves.
 
 - **Vincent (Hide) (My Boy):** He's still around, thankfully. A good boy, even if he could definitely spend more time cuddling with me. I miss our old cuddle sessions.
 
@@ -35,7 +35,7 @@ Ever since Luka arrived, it feels like everyone's attention has shifted to him.
 
 What about me? I'm still here! I'm still cute! I still need cuddles!
 
-I miss those good old days when it was just me and my humans, spending quality time together in our condo.
+I miss those good old days when it was just me and my humans, spending quality time together in our place.
 
 An automatic feeder is NOT enough to satisfy me.
 
@@ -52,6 +52,25 @@ I have a family to look after, a boy to keep company, and a little brother to pu
 So I guess I have to keep working hard to support my family and make sure everyone gets fed.
 
 **Haaaa... I wish I didn't have to work.**
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+![Languages](https://skillicons.dev/icons?i=js,ts,python,java)
+
+### 🎨 Frontend Development
+![Frontend](https://skillicons.dev/icons?i=react,scss,css)
+
+### ⚙️ Backend Development & Frameworks
+![Backend](https://skillicons.dev/icons?i=spring,express,django)
+
+### ☁️ Cloud & DevOps
+![Cloud & DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes)
+
+### 🗄️ Databases
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres)
 
 ---
 
