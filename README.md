@@ -17,7 +17,9 @@ After all, somebody has to teach this little guy how things work around here.
 
 ---
 
-## 💗 My Humans
+## 🏠 Life at Home
+
+### 💗 My Humans
 
 - **Gwenda (My Girl):** She was the best girl. I miss her so much. Our place doesn't quite feel the same without her around. I hope she's somewhere warm, comfortable, and surrounded by all the love she deserves.
 
@@ -25,9 +27,7 @@ After all, somebody has to teach this little guy how things work around here.
 
 - **Luka (My Little Brother):** A beautiful little troublemaker who cries way too much. Still figuring out how to be a decent little brother. He's lucky I'm such a patient big sister.
 
----
-
-## 🥺 A Little About My Life
+### 🥺 A Little About My Life
 
 They really should spend more time with me.
 
@@ -53,55 +53,7 @@ So I guess I have to keep working hard to support my family and make sure everyo
 
 **Haaaa... I wish I didn't have to work.**
 
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-![Languages](https://skillicons.dev/icons?i=js,ts,python,java)
-
-### 🎨 Frontend Development
-![Frontend](https://skillicons.dev/icons?i=react,scss,css)
-
-### ⚙️ Backend Development & Frameworks
-![Backend](https://skillicons.dev/icons?i=spring,express,django)
-
-### ☁️ Cloud & DevOps
-![Cloud & DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes)
-
-## ☁️ AWS Cloud Services
-
-### ⚡ Compute & Containers
-<p>
-  <img src="https://api.iconify.design/logos/aws-lambda.svg" width="48" alt="Lambda"/>
-  <img src="https://api.iconify.design/logos/aws-ecs.svg" width="48" alt="ECS"/>
-</p>
-
-### 🔄 Application Integration & Orchestration
-<p>
-  <img src="https://api.iconify.design/logos/aws-sqs.svg" width="48" alt="SQS"/>
-  <img src="https://api.iconify.design/logos/aws-step-functions.svg" width="48" alt="Step Functions"/>
-  <img src="https://api.iconify.design/logos/aws-api-gateway.svg" width="48" alt="API Gateway"/>
-</p>
-
-### 🗄️ Storage & Database
-<p>
-  <img src="https://api.iconify.design/logos/aws-s3.svg" width="48" alt="S3"/>
-  <img src="https://api.iconify.design/logos/aws-dynamodb.svg" width="48" alt="DynamoDB"/>
-</p>
-
-### 🤖 AI/ML & Monitoring
-<p>
-  <img src="https://api.iconify.design/logos/aws-sagemaker.svg" width="48" alt="SageMaker"/>
-  <img src="https://api.iconify.design/logos/aws-cloudwatch.svg" width="48" alt="CloudWatch"/>
-</p>
-
-### 🗄️ Databases
-![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres)
-
----
-
-## 💻 My Skills
+### 💻 My Skills
 
 | Skill | Proficiency |
 |---|---|
@@ -114,9 +66,7 @@ So I guess I have to keep working hard to support my family and make sure everyo
 | Demanding cuddles | 100% |
 | Actually working | 0% |
 
----
-
-## 📊 Current Status
+### 📊 Current Status
 
 ```text
 Sleeping:             ██████████ 100%
@@ -128,9 +78,7 @@ Willingness to work:  ░░░░░░░░░░ 0%
 Love for my family:   ██████████ ∞
 ```
 
----
-
-## 🐱 My Life Philosophy
+### 🐱 My Life Philosophy
 
 > Being the big sister isn't easy.
 >
@@ -144,7 +92,62 @@ Love for my family:   ██████████ ∞
 
 ---
 
-### Thanks for visiting my profile!
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=js,ts,python,java)
+
+### 🎨 Frontend Development
+
+![Frontend](https://skillicons.dev/icons?i=react,scss,css)
+
+### ⚙️ Backend Development & Frameworks
+
+![Backend](https://skillicons.dev/icons?i=spring,express,django)
+
+### ☁️ Cloud & DevOps
+
+![Cloud & DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes)
+
+#### ☁️ AWS Cloud Services
+
+##### ⚡ Compute & Containers
+
+<p>
+  <img src="https://api.iconify.design/logos/aws-lambda.svg" width="48" alt="Lambda"/>
+  <img src="https://api.iconify.design/logos/aws-ecs.svg" width="48" alt="ECS"/>
+</p>
+
+##### 🔄 Application Integration & Orchestration
+
+<p>
+  <img src="https://api.iconify.design/logos/aws-sqs.svg" width="48" alt="SQS"/>
+  <img src="https://api.iconify.design/logos/aws-step-functions.svg" width="48" alt="Step Functions"/>
+  <img src="https://api.iconify.design/logos/aws-api-gateway.svg" width="48" alt="API Gateway"/>
+</p>
+
+##### 🗄️ Storage & Database
+
+<p>
+  <img src="https://api.iconify.design/logos/aws-s3.svg" width="48" alt="S3"/>
+  <img src="https://api.iconify.design/logos/aws-dynamodb.svg" width="48" alt="DynamoDB"/>
+</p>
+
+##### 🤖 AI/ML & Monitoring
+
+<p>
+  <img src="https://api.iconify.design/logos/aws-sagemaker.svg" width="48" alt="SageMaker"/>
+  <img src="https://api.iconify.design/logos/aws-cloudwatch.svg" width="48" alt="CloudWatch"/>
+</p>
+
+### 🗄️ Databases
+
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres)
+
+---
+
+## Thanks for visiting my profile!
 
 Now please give me some cuddles.
 
