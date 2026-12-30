@@ -98,83 +98,6 @@ Love for my family:   ██████████ ∞
 <div align="center">
 
 ```text
-                 ;cXo
-                PQXXOEO
-               =OXXEoPQX
-              ;PXXXoEXQPX.              ;oXEcEX
-              cXXXXXEOQBQE.             .QPQB=Qo;,
-              XoXXEoXQPBQBo              cB8OXBE==X:
-              ;QEoXooXPQBQPX,    ..::;;;cXEE=XQXXXXO=
-              ,OOooXXPPQBQBQOEooOOEEoEEoEXEoEOOOPOEXE
-               PEEXXoOPQBQQQBBBQQXXEXXEEXcoXOOQOooXco
-               oXXEcoQXXQBQQBPQQOXXXoPXXXc;cOXEPXocoX.
-               oEOoEOXXPBBQB8B8QQQPPXEc;==;;X:cXQEoXXX
-               PXQQXOEOQBPOQQQBEEEOXOXX;cXc;c:X=cOXXoPX
-              ,PPXO8PQBBBPOOQXX=;=oXPOc=;XX=cocc=;XXEQO:
-              ;EPBOQOPQXPXEEcXoX::OBQoc==XXcX;c;=c;ccXPX
-              =XOQBBBOXXEoXXcXXXEXPXOOc;;===XX;=cEPEEEoE
-              =;cOQOoXcoooXoOo;coPXPo=X;;;==XcXEoBPXXoXoo
-              ;=cX;cX=oXoX;XQc=oXXXPPX:;;;;=X:OXEQEOE==Xc
-             .=cX==cXXXoOBPEOQc;;oPXPEX=::=;=;BXXXO=cEOXEc
-             :,,;c=XccXXXEQQ8QPOOEPPQPc;=co===oOXcXEoEOXXc
-             =;,:cooc=c==oPOXPBQQQBBX=;:co:;;;;:==;=oXoOPX
-            ,=c==XXXc=XoXXXQQOQQQ8PccccXo=;=ccXc::==XoOOOo
-            .==c==coXocoOEXXXBoQQXXXoEXPQEEcoEP=;:=coXPPXX
-            ,=;=;=XoEXooXPXQPOPQPXXXXoXXXXQOPX=oX=;XoBQXO=
-            ,;ccccXoXPQXoo;cooE;coXOXOc=OXXPXXOOXPX=EBXPQ:
-            ,;XXoEXEoEQB8QXXcEXXEEXEPEQOBQXPEEXQPOOEB8BPE
-            ;;==XXOOOOXQXoXEXOXEOXXOOXooPQooOQOQBPQPQQPPX
-            ;.;;ocEOQXQQPPPPBQQ88PQPQOPBPE;;;XPEPQBQPBBOX:
-         ::=;Xc=XXEXPPPXPBBPPQPQBQBBQQQPX;;:;=XQOPBQXQOOEcEX
-       .c,.c;c=XXcOQPEPQBQXPPOPPPOBPXPOE===;==OOPPPPPEEPXoEooX
-    .:cX;;=X=cccXXEoEQOQQPBQBBBQPBBOPXoX==;cXEXQQQQXEooPXQXccoO
-  =E=;cc;;;==coEooOQPOQPBPQ8BQXQQPEQocXEEOEEcXOXccXXoXoPXXBo=cXX
-;cEo=;;:===;XXXEoEPBQOPBBBPBBBNPPXoXPXPXooc=;;==EXQEoccPEXBBPc;c
-:=oc==:.oo,;:=oXOPQOQOQQQBPQQOXPXXOXXOOXPQOPXQPBBQoXXc=EEPP88Ecc
-;cXXXc.=;;===oXXQOoXEOPQQOOPOPPPQPPQQQcQBBBOOOQBQXX==ccEEOOBBQEo
-cEEXc..ooXEXX,.,::,=cEXXQPBO=QQQBBQQQQXBB8XoQQBPPXc;XoXoEQPBBPXQ
-oXXXc..=cBc===c...:;oXXPBBQOOQBQBQQQPQOPBQPOPPXPEoX=coXXEoQQB8cQ
-oXco=,:;XPQXccc:,,.;cQPPQEXXXXPOEEoXEEOOXOOOEEXXEoc=XXoEXPPQQOOB
-oXoEc,c:=Q8Po==ccXXXPXEE=,PcXXo;ccXoEoX=cXEOXXX=occXoXPEQBBOPXQQ
-XXc==,c=cPQBOPEEXXOOQXXBXc=c=c8cX;XPocXoccXXEOooc==ooPQP8QBQOOXX
-oXo,.c:;:PQPPBQPQQPBOo=XXoEoXcE==o;oo==ooXXcEEoXc;XXXBQBB8BBOOEX
-Xoc: ;=;=PBE==cXXoXEo=XooXXXXOXc=;cEXXXXEocXoXX==oOPQQQQQBQBPPPP
-XXco:c;XXBBcX=XXc===XEXo:;X=XoEOOPOoQPBOEPOOoXoOBQ888BBBBQOPOPBO
-XoX=;:;=EQB;:=cc===:XQcocc=cXXoQBBPQQB8BQBB88PP88PBPXEQB8QOQPoQP
-cXc,;=ccX88;;=c;=:c=EEXEcXXXXEXoXQPQQPPOPOPPPPQPXXccoXPPOBPOEPoO
-=X;.=c==cQQE;X;,::,;=XEXooEOEEoX=c;;;=cccEcX=XOE=cXcoEBXEQQPEOPO
-cXXc:;:=cXBPO;::...X:;c. =:=:;:;X:oocXoo=:=c;coccoo=oEPOPOPPOXXP
-EX= ::o=cXQOXc;;o:,;coo;==;==;:cc.coo==c==:;;:XXXoXX=oXPOQOXEOEOQ
-Oo..=c;==XOBPX;;.==Xcco:=;===;XX===;==;=cc:;;=;XXEXXOQXXBBPBOPPP
-```
-
-</div>
-</details>
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-![Languages](https://skillicons.dev/icons?i=js,ts,python,java)
-
-### 🎨 Frontend Development
-
-![Frontend](https://skillicons.dev/icons?i=react,scss,css)
-
-### ⚙️ Backend Development & Frameworks
-
-![Backend](https://skillicons.dev/icons?i=spring,express,django)
-
-### ☁️ Cloud & DevOps
-
-![Cloud & DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes)
-
-## 🐾 Cuddle Time
-
-```text
-
 
 
 
@@ -310,6 +233,29 @@ BMMQoENN8P8QNNNBBBQQ888OXoEPEPQNBBQ8PQQ8OBQc8PQO88XOXXP:XPcXQ8NMNB8OXOO;o=;8B8o;
               OQP88EEEP888QOOQEXPPPOPPPOOOOOOOO8PQ8O88BQOQ88888OOOOOOOO8888QQQQQQQBBBBBBBBBBBBBBBBBBBQQBBBBBBBBBBBBBBBBBBNNNBNMMMMO-
               BNPO8EocoEEPOEP8XXEEPOOOPPPOOOOPOOPQPOO8B88Q8O88OOOOOOOOOOOOOOOOPPPO888BQQBBBBBBBBQQBBBBQQBBBBBBBBBBBBBBBBBBNNNNMMMBc.
 ```
+
+</div>
+</details>
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+![Languages](https://skillicons.dev/icons?i=js,ts,python,java)
+
+### 🎨 Frontend Development
+
+![Frontend](https://skillicons.dev/icons?i=react,scss,css)
+
+### ⚙️ Backend Development & Frameworks
+
+![Backend](https://skillicons.dev/icons?i=spring,express,django)
+
+### ☁️ Cloud & DevOps
+
+![Cloud & DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes)
 
 ### 🗄️ Databases
 
