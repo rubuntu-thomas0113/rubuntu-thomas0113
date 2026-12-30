@@ -69,6 +69,33 @@ So I guess I have to keep working hard to support my family and make sure everyo
 ### ☁️ Cloud & DevOps
 ![Cloud & DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes)
 
+## ☁️ AWS Cloud Services
+
+### ⚡ Compute & Containers
+<p>
+  <img src="https://api.iconify.design/logos/aws-lambda.svg" width="48" alt="Lambda"/>
+  <img src="https://api.iconify.design/logos/aws-ecs.svg" width="48" alt="ECS"/>
+</p>
+
+### 🔄 Application Integration & Orchestration
+<p>
+  <img src="https://api.iconify.design/logos/aws-sqs.svg" width="48" alt="SQS"/>
+  <img src="https://api.iconify.design/logos/aws-step-functions.svg" width="48" alt="Step Functions"/>
+  <img src="https://api.iconify.design/logos/aws-api-gateway.svg" width="48" alt="API Gateway"/>
+</p>
+
+### 🗄️ Storage & Database
+<p>
+  <img src="https://api.iconify.design/logos/aws-s3.svg" width="48" alt="S3"/>
+  <img src="https://api.iconify.design/logos/aws-dynamodb.svg" width="48" alt="DynamoDB"/>
+</p>
+
+### 🤖 AI/ML & Monitoring
+<p>
+  <img src="https://api.iconify.design/logos/aws-sagemaker.svg" width="48" alt="SageMaker"/>
+  <img src="https://api.iconify.design/logos/aws-cloudwatch.svg" width="48" alt="CloudWatch"/>
+</p>
+
 ### 🗄️ Databases
 ![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres)
 
